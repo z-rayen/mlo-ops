@@ -3,6 +3,7 @@
 
 # --- Données et calcul ---
 numpy>=1.26
+prefect==3.9.8
 pandas>=2.2,<2.3        # Evidently 0.7 ne supporte pas pandas 3 (rapport de dérive)
 pillow>=10.0
 scikit-learn>=1.4
