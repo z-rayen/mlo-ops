@@ -1,8 +1,10 @@
-# Environnement Python
-venv/
+﻿# Environnement Python
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Jupyter
 .ipynb_checkpoints/
 
 # Données et modèles (gérés par DVC, pas par Git)
@@ -21,8 +23,12 @@ mlartifacts/
 mlruns/
 # dossier de travail Ultralytics
 /runs/
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
 
-# Divers
+# Configuration locale
 .vscode/
 .DS_Store
 # Frontend
@@ -41,8 +47,7 @@ reports/data_validation/*/examples/
 data/rag/docs/*
 data/rag/index/*
 
-# Local agent and editor settings (never commit)
-.claude/settings.local.json
+
 
 # Environnements réels (secrets) : seuls les modèles *.env.example sont versionnés
 env/*.env
@@ -54,6 +59,16 @@ reports/monitoring/latest.json
 reports/monitoring/evidently.html
 reports/monitoring/ingestion.json
 
-# Journaux et rapports g�n�r�s
+# Journaux et rapports g�n�r�s
 *.log
 reports/monitoring/
+# Fichiers temporaires et tests
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# MLflow
+mlruns/
+
+# Cache DVC
+.dvc/cache/
