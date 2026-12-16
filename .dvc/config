@@ -1,4 +1,7 @@
 [core]
+    remote = origin
+['remote "origin"']
+    url = https://dagshub.com/olive-cad-team/projet-olivier.dvc
     remote = gdrive
 ['remote "gdrive"']
     url = gdrive://18cXnxtHkfKgnKppeeqkiJeS1D2ys2bbv
