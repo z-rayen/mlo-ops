@@ -45,6 +45,8 @@ mlflow.db
 reports/data_validation/*/examples/
 # RAG : documents téléchargés et index reconstruit en local
 data/rag/docs/*
+data/rag/index/*# Journaux des triggers (questions, métriques, événements)
+logs/
 data/rag/index/*
 
 
